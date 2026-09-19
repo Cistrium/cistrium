@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:001a33,50:0066ff,100:00ccff&section=header"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:3a0f0d,50:d9531e,100:f2a93b&section=header"/>
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://images.weserv.nl/?url=img.shields.io/badge/%50%72%6f%66%69%6c%65%20%56%69%65%77%73-%32%2e%38%6b-%30%30%39%34%66%66?style=%66%6c%61%74&labelColor=%33%33%33%33%33%33" alt="Profile Views" />
+  <img src="https://images.weserv.nl/?url=img.shields.io/badge/%50%72%6f%66%69%6c%65%20%56%69%65%77%73-%33%2e%37%6b-%64%39%35%33%31%65?style=%66%6c%61%74&labelColor=%33%33%33%33%33%33" alt="Profile Views" />
 </p>
 
 ---
@@ -26,5 +26,5 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:001a33,50:0066ff,100:00ccff&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:3a0f0d,50:d9531e,100:f2a93b&section=footer"/>
 </p>
