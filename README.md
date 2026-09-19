@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/-JUf7UtzkbIAAAAd/rat-rats.gif" width="250px" height="250px" style="object-fit:cover; border-radius:20px;" alt="Rat" />
+  <img src="https://media1.tenor.com/m/-JUf7UtzkbIAAAAd/rat-rats.gif" width="450px" height="250px" style="object-fit:cover; border-radius:20px;" alt="Rat" />
 </p>
 
 <p align="center">
