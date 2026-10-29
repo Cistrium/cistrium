@@ -20,7 +20,7 @@
 <br>
 
 <p align="center">
-  <a href="https://cistrium.github.io/">
+  <a href="https://cistrium.cat/">
     Website
   </a>
 </p>
