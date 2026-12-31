@@ -8,35 +8,23 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PROFILE%20VIEWS-3.7k-777777?style=flat-square&labelColor=111111" alt="Profile Views"/>
+  <img src="https://img.shields.io/badge/PROFILE%20VIEWS-3.7k-777777?style=flat-square&labelColor=111111"/>
 </p>
 
 ---
 
-<h2 align="center">ABOUT</h2>
-
 <p align="center">
-  Developer · Creator · Internet Explorer
-  <br><br>
-  Building things on the internet.
-  <br>
-  Focused on ideas, experiments and clean execution.
-</p>
-
-<br>
-
-<h3 align="center">LINKS</h3>
-
-<p align="center">
-  <a href="https://cistrium.cat/">
-    <img src="https://img.shields.io/badge/WEBSITE-111111?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  <a href="https://t.me/evenings">
+    <img src="https://img.shields.io/badge/TELEGRAM-111111?style=for-the-badge&logo=telegram&logoColor=white"/>
   </a>
-</p>
-
-<br>
-
-<p align="center">
-  <sub>Less noise. More substance.</sub>
+  &nbsp;
+  <a href="https://guns.lol/cistrium">
+    <img src="https://img.shields.io/badge/GUNS.LOL-111111?style=for-the-badge&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://aory.gg">
+    <img src="https://img.shields.io/badge/AORY-111111?style=for-the-badge&logoColor=white"/>
+  </a>
 </p>
 
 <p align="center">
