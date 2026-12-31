@@ -1,30 +1,44 @@
+
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:3a0f0d,50:d9531e,100:f2a93b&section=header"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:000000,50:171717,100:303030&section=header"/>
 </p>
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/-JUf7UtzkbIAAAAd/rat-rats.gif" width="635px" height="150px" style="object-fit:cover; border-radius:20px;" alt="Rat" />
+  <img src="https://media1.tenor.com/m/-JUf7UtzkbIAAAAd/rat-rats.gif" width="635px" height="150px" style="object-fit:cover; border-radius:12px;" alt="Rat"/>
 </p>
 
 <p align="center">
-  <img src="https://images.weserv.nl/?url=img.shields.io/badge/%50%72%6f%66%69%6c%65%20%56%69%65%77%73-%33%2e%37%6b-%64%39%35%33%31%65?style=%66%6c%61%74&labelColor=%33%33%33%33%33%33" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/PROFILE%20VIEWS-3.7k-777777?style=flat-square&labelColor=111111" alt="Profile Views"/>
 </p>
 
 ---
 
+<h2 align="center">ABOUT</h2>
+
 <p align="center">
-  I make random things on the internet.<br>
-  Sometimes they work, sometimes I call it a feature.
+  Developer · Creator · Internet Explorer
+  <br><br>
+  Building things on the internet.
+  <br>
+  Focused on ideas, experiments and clean execution.
+</p>
+
+<br>
+
+<h3 align="center">LINKS</h3>
+
+<p align="center">
+  <a href="https://cistrium.cat/">
+    <img src="https://img.shields.io/badge/WEBSITE-111111?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
 </p>
 
 <br>
 
 <p align="center">
-  <a href="https://cistrium.cat/">
-    Website
-  </a>
+  <sub>Less noise. More substance.</sub>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:3a0f0d,50:d9531e,100:f2a93b&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:303030,50:171717,100:000000&section=footer"/>
 </p>
